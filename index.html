@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html class="scroll-smooth" lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <title>Kris — UI/UX Designer &amp; Front-End Developer</title>
     <!-- Google Fonts: Syne for punchy display headers, Plus Jakarta Sans for crisp modern body -->
-    <link href="https://fonts.googleapis.com" rel="preconnect" />
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;family=Syne:wght@700;800&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
     <!-- Tailwind CSS v3 CDN with forms plugin -->
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <!-- Tailwind Configuration -->
@@ -94,7 +94,7 @@
         </nav>
         <!-- Action Button / Mobile Indicator -->
         <div class="flex items-center gap-4">
-          <a class="hidden sm:inline-flex items-center justify-center px-4 py-2 text-xs font-semibold uppercase tracking-wider text-black bg-brand-lime hover:bg-brand-limeLight rounded-md transition-all shadow-[0_0_15px_rgba(126,164,29,0.3)]" href="./John Kristianne Tabile_UIUX_Resume_2026.pdf" target="_blank"> Hire Me </a>
+          <a class="hidden sm:inline-flex items-center justify-center px-4 py-2 text-xs font-semibold uppercase tracking-wider text-black bg-brand-lime hover:bg-brand-limeLight rounded-md transition-all shadow-[0_0_15px_rgba(126,164,29,0.3)]" href="./John Kristianne Tabile_UIUX_Resume_2026.pdf" target="_blank"> Let's Talk </a>
         </div>
       </div>
     </header>
@@ -103,33 +103,48 @@
     <section class="relative pt-36 pb-24 md:pt-48 md:pb-32 px-4 sm:px-6 lg:px-8 overflow-hidden bg-grid-pattern flex flex-col items-center justify-center text-center" id="hero">
       <!-- Giant Monogram Background Graphic -->
       <div class="absolute inset-0 flex items-center justify-center pointer-events-none -z-10 select-none overflow-hidden">
-        <svg class="w-[720px] h-[720px] stroke-brand-limeLight monogram-bg" fill="none" viewbox="0 0 100 100">
+        <svg class="w-[720px] h-[720px] stroke-brand-limeLight monogram-bg" fill="none" viewBox="0 0 100 100">
           <path d="M 25,10 L 25,90 M 25,50 L 75,10 M 45,35 L 80,90" stroke="currentColor" stroke-width="1.5"></path>
         </svg>
       </div>
-      <div class="max-w-4xl mx-auto flex flex-col items-center">
-        <!-- Eyebrow Subheader -->
-        <p class="text-xs sm:text-sm tracking-[0.25em] uppercase text-gray-400 font-semibold mb-5"> WELCOME TO MY UI/UX PORTFOLIO </p>
-        <!-- Main Headline -->
-        <h1 class="font-heavy text-3xl sm:text-5xl lg:text-6xl text-white tracking-tight leading-[1.1] mb-6 uppercase text-glow max-w-3xl"> UI/UX DESIGNER &amp; FRONT-END <span class="text-brand-limeLight">DEVELOPER</span>
-        </h1>
-        <!-- Personal Salutation -->
-        <h2 class="text-lg sm:text-xl font-semibold text-gray-100 mb-4"> Hello! I'm Kris, a UI/UX Designer based in the Philippines. </h2>
-        <!-- Bio / Summary -->
-        <p class="text-sm sm:text-base text-gray-400 max-w-2xl leading-relaxed mb-8"> UI/UX Designer with 2+ years of experience crafting intuitive, responsive web and mobile interfaces. Skilled in Figma, HTML5, CSS3, Bootstrap, and JavaScript, I bridge design and front-end development to turn user needs into clean, functional digital products. </p>
-        <!-- Primary Call to Action Button -->
-        <a class="inline-flex items-center justify-center px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-black bg-brand-lime hover:bg-brand-limeLight transition-all transform hover:scale-[1.02] shadow-[0_0_25px_rgba(126,164,29,0.35)] mb-14" href="#projects"> Explore Featured Projects </a>
-        <!-- Specialized Stack & Core Technologies Badges -->
-        <div class="w-full pt-6 border-t border-brand-border/40">
-          <p class="text-[11px] sm:text-xs tracking-[0.2em] uppercase text-gray-500 font-medium mb-4"> SPECIALIZED STACK | CORE TECHNOLOGIES </p>
-          <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
-            <span class="px-4 py-1.5 rounded-full text-xs font-medium bg-[#141710] border border-brand-border text-gray-300">Figma</span>
-            <span class="px-4 py-1.5 rounded-full text-xs font-medium bg-[#141710] border border-brand-border text-gray-300">HTML</span>
-            <span class="px-4 py-1.5 rounded-full text-xs font-medium bg-[#141710] border border-brand-border text-gray-300">CSS</span>
-            <span class="px-4 py-1.5 rounded-full text-xs font-medium bg-[#141710] border border-brand-border text-gray-300">Bootstrap</span>
-            <span class="px-4 py-1.5 rounded-full text-xs font-medium bg-[#141710] border border-brand-border text-gray-300">JavaScript</span>
-            <span class="px-4 py-1.5 rounded-full text-xs font-medium bg-[#141710] border border-brand-border text-gray-300">Git</span>
-            <span class="px-4 py-1.5 rounded-full text-xs font-medium bg-[#141710] border border-brand-border text-gray-300">GitHub</span>
+      <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center text-left">
+        <!-- Left Column: Bio & Text Content -->
+        <div class="lg:col-span-7 flex flex-col items-start">
+          <!-- Eyebrow Subheader -->
+          <p class="text-xs sm:text-sm tracking-[0.25em] uppercase text-brand-limeLight font-semibold mb-4"> WELCOME TO MY UI/UX PORTFOLIO </p>
+          <!-- Main Headline -->
+          <h1 class="font-heavy text-4xl sm:text-5xl lg:text-6xl text-white tracking-tight leading-[1.1] mb-6 uppercase text-glow"> UI/UX DESIGNER &amp; FRONT-END <span class="text-brand-limeLight">DEVELOPER</span>
+          </h1>
+          <!-- Personal Salutation -->
+          <h2 class="text-lg sm:text-xl font-semibold text-gray-100 mb-3"> Hello! I'm Kris, a UI/UX Designer based in the Philippines. </h2>
+          <!-- Bio / Summary -->
+          <p class="text-sm sm:text-base text-gray-400 max-w-xl leading-relaxed mb-8"> Interfacing intuitive digital experiences with solid front-end architectures. Skilled in Figma, HTML5, CSS3, Bootstrap, and JavaScript, bridging design and development to build clean, functional, and impactful digital products. </p>
+          <!-- Primary Call to Action Button & Secondary Links -->
+          <div class="flex flex-wrap items-center gap-4 mb-10">
+            <a class="inline-flex items-center justify-center px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-black bg-brand-lime hover:bg-brand-limeLight transition-all transform hover:scale-[1.02] shadow-[0_0_25px_rgba(126,164,29,0.35)]" href="#projects"> Explore Featured Projects </a>
+            <a class="inline-flex items-center justify-center px-6 py-3.5 rounded-full text-sm font-semibold tracking-wide text-gray-300 hover:text-white border border-brand-border hover:border-brand-lime transition-all" href="#contact"> Let's Talk </a>
+          </div>
+          <!-- Specialized Stack & Core Technologies Badges -->
+          <div class="w-full pt-6 border-t border-brand-border/40">
+            <p class="text-[11px] sm:text-xs tracking-[0.2em] uppercase text-gray-500 font-medium mb-3"> SPECIALIZED STACK | CORE TECHNOLOGIES </p>
+            <div class="flex flex-wrap items-center gap-2 sm:gap-2.5">
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-[#141710] border border-brand-border text-gray-300">Figma</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-[#141710] border border-brand-border text-gray-300">HTML5</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-[#141710] border border-brand-border text-gray-300">CSS3</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-[#141710] border border-brand-border text-gray-300">Bootstrap</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-[#141710] border border-brand-border text-gray-300">JavaScript</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-[#141710] border border-brand-border text-gray-300">Git</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-[#141710] border border-brand-border text-gray-300">GitHub</span>
+            </div>
+          </div>
+        </div>
+        <!-- Right Column: Profile Picture Card -->
+        <div class="lg:col-span-5 flex justify-center lg:justify-end">
+          <div class="relative w-full max-w-[420px] aspect-[4/5] rounded-3xl bg-[#141710] border border-brand-border/80 p-3 sm:p-4 shadow-[0_0_35px_rgba(126,164,29,0.15)] overflow-hidden group">
+            <div class="w-full h-full rounded-2xl overflow-hidden bg-[#0d0f0a] border border-brand-border/60 relative">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuACn89OJUPJaWHcIjz_tFIymyTl7xMzcr-HNp73pVQCy7Kl8Tsr0gUHK_bomGUKidb9hTqbxt13ccRPdVKzjgt21u3Y5ii92BTP6AZ34vOmrkVtknLaBONUDi6Jpni_uYv3j-rDljEk_BhYir5XFiW1XwTjHxJavMwZ7FTEnvEYGpmp-0wzjE7eoIhROZ0IZLPuPQnRbeEavSM_WDePjlP_5RPJeodRo-k1LX_RSf3skQ_M-hKYGn9X" alt="Kris" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none"></div>
+            </div>
           </div>
         </div>
       </div>
@@ -174,7 +189,7 @@
         <!-- MongoDB -->
         <div class="group flex flex-col items-center justify-center p-4 h-28 rounded-xl bg-[#11140e] border border-brand-border/80 hover:border-emerald-500/50 hover:bg-[#161a12] transition-all">
           <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-emerald-500/10 text-emerald-400 mb-1">
-            <svg class="w-7 h-7" fill="currentColor" viewbox="0 0 24 24">
+            <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
               <path d="M12 2C12 2 7 7.5 7 13.5C7 17.09 9.91 20 13.5 20C17.09 20 20 17.09 20 13.5C20 7.5 12 2 12 2ZM12.7 18.2V14.1H11.3V18.2C9.5 17.7 8.3 16.1 8.3 14.2C8.3 10.7 11.2 6.5 12 5.5C12.8 6.5 15.7 10.7 15.7 14.2C15.7 16.1 14.5 17.7 12.7 18.2Z"></path>
             </svg>
           </div>
@@ -188,7 +203,7 @@
         <!-- React -->
         <div class="group flex flex-col items-center justify-center p-4 h-28 rounded-xl bg-[#11140e] border border-brand-border/80 hover:border-cyan-400/50 hover:bg-[#161a12] transition-all">
           <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-cyan-400/10 text-cyan-400 mb-1">
-            <svg class="w-7 h-7 animate-[spin_10s_linear_infinite]" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24">
+            <svg class="w-7 h-7 animate-[spin_10s_linear_infinite]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
               <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(0 12 12)"></ellipse>
               <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"></ellipse>
               <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"></ellipse>
@@ -200,7 +215,7 @@
         <!-- Node.js -->
         <div class="group flex flex-col items-center justify-center p-4 h-28 rounded-xl bg-[#11140e] border border-brand-border/80 hover:border-green-500/50 hover:bg-[#161a12] transition-all">
           <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-green-500/10 text-green-500 mb-1">
-            <svg class="w-7 h-7" fill="currentColor" viewbox="0 0 24 24">
+            <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
               <path d="M12 2L3 7.2V16.8L12 22L21 16.8V7.2L12 2ZM12 4.1L18.8 8L12 12L5.2 8L12 4.1ZM4.8 9.5L11.1 13.2V20.2L4.8 16.5V9.5ZM12.9 20.2V13.2L19.2 9.5V16.5L12.9 20.2Z"></path>
             </svg>
           </div>
@@ -228,7 +243,7 @@
             <div class="w-full aspect-video rounded-xl bg-gradient-to-b from-[#182110] to-[#0c0f08] border border-brand-border/60 flex items-center justify-center mb-6 overflow-hidden relative">
               <div class="w-24 h-24 rounded-full bg-blue-600 flex items-center justify-center shadow-lg relative overflow-hidden">
                 <!-- Mountain & Sun placeholder artwork matching reference snapshot -->
-                <svg class="w-14 h-14 text-white" fill="currentColor" viewbox="0 0 24 24">
+                <svg class="w-14 h-14 text-white" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M19.5 21a3 3 0 0 0 3-3v-4.5a3 3 0 0 0-3-3h-1.5a3 3 0 0 0-3 3V18a3 3 0 0 0 3 3h1.5z" opacity="0"></path>
                   <path d="M14 6l-3.75 5h3.25L9 18h11l-6-12z" fill="#ffffff"></path>
                   <path d="M5 18l3.5-4.5L11 17H5z" fill="#dbeafe"></path>
@@ -244,7 +259,7 @@
           <div class="pt-4 border-t border-brand-border/60 flex items-center justify-between text-xs text-gray-400">
             <span>Node.js • Express • Postman</span>
             <a aria-label="View project details" class="w-8 h-8 rounded-full border border-brand-border/90 flex items-center justify-center text-gray-300 hover:text-white hover:bg-brand-lime hover:border-brand-lime transition-all" href="#contact">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path d="M7 17L17 7M17 7H7M17 7V17"></path>
               </svg>
             </a>
@@ -261,7 +276,7 @@
             <!-- Project Thumbnail Graphic -->
             <div class="w-full aspect-video rounded-xl bg-gradient-to-b from-[#182110] to-[#0c0f08] border border-brand-border/60 flex items-center justify-center mb-6 overflow-hidden relative">
               <div class="w-24 h-24 rounded-full bg-blue-600 flex items-center justify-center shadow-lg relative overflow-hidden">
-                <svg class="w-14 h-14 text-white" fill="currentColor" viewbox="0 0 24 24">
+                <svg class="w-14 h-14 text-white" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M14 6l-3.75 5h3.25L9 18h11l-6-12z" fill="#ffffff"></path>
                   <path d="M5 18l3.5-4.5L11 17H5z" fill="#dbeafe"></path>
                   <circle cx="6" cy="8" fill="#ffffff" r="2.5"></circle>
@@ -276,7 +291,7 @@
           <div class="pt-4 border-t border-brand-border/60 flex items-center justify-between text-xs text-gray-400">
             <span>Node.js • Express • MongoDB</span>
             <a aria-label="View project details" class="w-8 h-8 rounded-full border border-brand-border/90 flex items-center justify-center text-gray-300 hover:text-white hover:bg-brand-lime hover:border-brand-lime transition-all" href="#contact">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path d="M7 17L17 7M17 7H7M17 7V17"></path>
               </svg>
             </a>
@@ -293,7 +308,7 @@
             <!-- Project Thumbnail Graphic -->
             <div class="w-full aspect-video rounded-xl bg-gradient-to-b from-[#182110] to-[#0c0f08] border border-brand-border/60 flex items-center justify-center mb-6 overflow-hidden relative">
               <div class="w-24 h-24 rounded-full bg-blue-600 flex items-center justify-center shadow-lg relative overflow-hidden">
-                <svg class="w-14 h-14 text-white" fill="currentColor" viewbox="0 0 24 24">
+                <svg class="w-14 h-14 text-white" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M14 6l-3.75 5h3.25L9 18h11l-6-12z" fill="#ffffff"></path>
                   <path d="M5 18l3.5-4.5L11 17H5z" fill="#dbeafe"></path>
                   <circle cx="6" cy="8" fill="#ffffff" r="2.5"></circle>
@@ -308,7 +323,7 @@
           <div class="pt-4 border-t border-brand-border/60 flex items-center justify-between text-xs text-gray-400">
             <span>MongoDB • Express • React • Node</span>
             <a aria-label="View project details" class="w-8 h-8 rounded-full border border-brand-border/90 flex items-center justify-center text-gray-300 hover:text-white hover:bg-brand-lime hover:border-brand-lime transition-all" href="#contact">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path d="M7 17L17 7M17 7H7M17 7V17"></path>
               </svg>
             </a>
@@ -325,7 +340,7 @@
             <!-- Project Thumbnail Graphic -->
             <div class="w-full aspect-video rounded-xl bg-gradient-to-b from-[#182110] to-[#0c0f08] border border-brand-border/60 flex items-center justify-center mb-6 overflow-hidden relative">
               <div class="w-24 h-24 rounded-full bg-blue-600 flex items-center justify-center shadow-lg relative overflow-hidden">
-                <svg class="w-14 h-14 text-white" fill="currentColor" viewbox="0 0 24 24">
+                <svg class="w-14 h-14 text-white" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M14 6l-3.75 5h3.25L9 18h11l-6-12z" fill="#ffffff"></path>
                   <path d="M5 18l3.5-4.5L11 17H5z" fill="#dbeafe"></path>
                   <circle cx="6" cy="8" fill="#ffffff" r="2.5"></circle>
@@ -340,7 +355,7 @@
           <div class="pt-4 border-t border-brand-border/60 flex items-center justify-between text-xs text-gray-400">
             <span>React • Node.js • MongoDB</span>
             <a aria-label="View project details" class="w-8 h-8 rounded-full border border-brand-border/90 flex items-center justify-center text-gray-300 hover:text-white hover:bg-brand-lime hover:border-brand-lime transition-all" href="#contact">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path d="M7 17L17 7M17 7H7M17 7V17"></path>
               </svg>
             </a>
@@ -357,7 +372,7 @@
             <!-- Project Thumbnail Graphic -->
             <div class="w-full aspect-video rounded-xl bg-gradient-to-b from-[#182110] to-[#0c0f08] border border-brand-border/60 flex items-center justify-center mb-6 overflow-hidden relative">
               <div class="w-24 h-24 rounded-full bg-blue-600 flex items-center justify-center shadow-lg relative overflow-hidden">
-                <svg class="w-14 h-14 text-white" fill="currentColor" viewbox="0 0 24 24">
+                <svg class="w-14 h-14 text-white" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M14 6l-3.75 5h3.25L9 18h11l-6-12z" fill="#ffffff"></path>
                   <path d="M5 18l3.5-4.5L11 17H5z" fill="#dbeafe"></path>
                   <circle cx="6" cy="8" fill="#ffffff" r="2.5"></circle>
@@ -372,7 +387,7 @@
           <div class="pt-4 border-t border-brand-border/60 flex items-center justify-between text-xs text-gray-400">
             <span>Figma • UI Design • UX Flow</span>
             <a aria-label="View project details" class="w-8 h-8 rounded-full border border-brand-border/90 flex items-center justify-center text-gray-300 hover:text-white hover:bg-brand-lime hover:border-brand-lime transition-all" href="#contact">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path d="M7 17L17 7M17 7H7M17 7V17"></path>
               </svg>
             </a>
@@ -389,7 +404,7 @@
             <!-- Project Thumbnail Graphic -->
             <div class="w-full aspect-video rounded-xl bg-gradient-to-b from-[#182110] to-[#0c0f08] border border-brand-border/60 flex items-center justify-center mb-6 overflow-hidden relative">
               <div class="w-24 h-24 rounded-full bg-blue-600 flex items-center justify-center shadow-lg relative overflow-hidden">
-                <svg class="w-14 h-14 text-white" fill="currentColor" viewbox="0 0 24 24">
+                <svg class="w-14 h-14 text-white" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M14 6l-3.75 5h3.25L9 18h11l-6-12z" fill="#ffffff"></path>
                   <path d="M5 18l3.5-4.5L11 17H5z" fill="#dbeafe"></path>
                   <circle cx="6" cy="8" fill="#ffffff" r="2.5"></circle>
@@ -404,7 +419,7 @@
           <div class="pt-4 border-t border-brand-border/60 flex items-center justify-between text-xs text-gray-400">
             <span>Figma • Prototyping • User Testing</span>
             <a aria-label="View project details" class="w-8 h-8 rounded-full border border-brand-border/90 flex items-center justify-center text-gray-300 hover:text-white hover:bg-brand-lime hover:border-brand-lime transition-all" href="#contact">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path d="M7 17L17 7M17 7H7M17 7V17"></path>
               </svg>
             </a>
@@ -446,24 +461,24 @@
               <!-- YOUR NAME -->
               <div>
                 <label class="block text-xs uppercase font-bold tracking-wider text-gray-300 mb-2" for="contact-name"> YOUR NAME </label>
-                <input class="w-full bg-[#1b2016] border border-brand-border rounded-lg px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-brand-limeLight focus:border-brand-limeLight" id="contact-name" placeholder="Ex. John Doe" type="text" />
+                <input class="w-full bg-[#1b2016] border border-brand-border rounded-lg px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-brand-limeLight focus:border-brand-limeLight" id="contact-name" placeholder="Ex. John Doe" type="text">
               </div>
               <!-- WORKING EMAIL -->
               <div>
                 <label class="block text-xs uppercase font-bold tracking-wider text-gray-300 mb-2" for="contact-email"> WORKING EMAIL </label>
-                <input class="w-full bg-[#1b2016] border border-brand-border rounded-lg px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-brand-limeLight focus:border-brand-limeLight" id="contact-email" placeholder="Enter your email" type="email" />
+                <input class="w-full bg-[#1b2016] border border-brand-border rounded-lg px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-brand-limeLight focus:border-brand-limeLight" id="contact-email" placeholder="Enter your email" type="email">
               </div>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
               <!-- PROJECT TYPE -->
               <div>
                 <label class="block text-xs uppercase font-bold tracking-wider text-gray-300 mb-2" for="contact-project-type"> PROJECT TYPE </label>
-                <input class="w-full bg-[#1b2016] border border-brand-border rounded-lg px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-brand-limeLight focus:border-brand-limeLight" id="contact-project-type" placeholder="Ex. Websites &amp; Landing Page" type="text" />
+                <input class="w-full bg-[#1b2016] border border-brand-border rounded-lg px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-brand-limeLight focus:border-brand-limeLight" id="contact-project-type" placeholder="Ex. Websites &amp; Landing Page" type="text">
               </div>
               <!-- SCHEDULE MEETING -->
               <div>
                 <label class="block text-xs uppercase font-bold tracking-wider text-gray-300 mb-2" for="contact-schedule"> SCHEDULE MEETING </label>
-                <input class="w-full bg-[#1b2016] border border-brand-border rounded-lg px-4 py-3 text-sm text-gray-300 placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-brand-limeLight focus:border-brand-limeLight" id="contact-schedule" type="date" />
+                <input class="w-full bg-[#1b2016] border border-brand-border rounded-lg px-4 py-3 text-sm text-gray-300 placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-brand-limeLight focus:border-brand-limeLight" id="contact-schedule" type="date">
               </div>
             </div>
             <!-- TELL ME ABOUT YOUR PROJECT -->
@@ -488,7 +503,7 @@
         </div>
         <!-- Newsletter Form -->
         <form class="flex flex-col sm:flex-row gap-3 max-w-2xl mb-4" onsubmit="event.preventDefault();">
-          <input class="flex-1 bg-[#1a2016] border border-brand-border rounded-lg px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-brand-limeLight" placeholder="Enter your email" type="email" />
+          <input class="flex-1 bg-[#1a2016] border border-brand-border rounded-lg px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-brand-limeLight" placeholder="Enter your email" type="email">
           <button class="px-8 py-3 rounded-lg text-sm font-semibold tracking-wide text-black bg-brand-lime hover:bg-brand-limeLight transition-colors" type="submit"> Subscribe </button>
         </form>
         <!-- Disclaimer Note -->
@@ -554,7 +569,7 @@
     <!-- BEGIN: BackToTop -->
     <!-- Floating Back to Top Button on bottom right -->
     <a aria-label="Back to top" class="fixed bottom-6 right-6 w-11 h-11 rounded-full bg-brand-lime hover:bg-brand-limeLight text-black flex items-center justify-center shadow-lg transition-transform hover:scale-110 z-40" href="#hero">
-      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewBox="0 0 24 24">
         <path d="M12 19V5M5 12l7-7 7 7"></path>
       </svg>
     </a>
