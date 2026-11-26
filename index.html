@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Kris — UI/UX Designer &amp; Front-End Developer</title>
+    <!-- Google Fonts: Syne for punchy display headers, Plus Jakarta Sans for crisp modern body -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;family=Syne:wght@700;800&amp;display=swap" rel="stylesheet" />
+    <!-- Tailwind CSS v3 CDN with forms plugin -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Tailwind Configuration -->
+    <script data-purpose="tailwind-config">
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                black: '#090a07',
+                dark: '#0f110c',
+                card: '#141710',
+                input: '#1a1e15',
+                border: '#242a1d',
+                lime: '#7ea41d',
+                limeLight: '#9ec828',
+                limeDark: '#567012',
+                accent: '#8ea722',
+              }
+            },
+            fontFamily: {
+              display: ['Syne', 'sans-serif'],
+              sans: ['Plus Jakarta Sans', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <!-- Custom CSS for specialized visuals -->
+    <style data-purpose="custom-typography">
+      .font-heavy {
+        font-family: 'Syne', sans-serif;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+      }
+
+      .text-glow {
+        text-shadow: 0 0 25px rgba(158, 200, 40, 0.25);
+      }
+    </style>
+    <style data-purpose="custom-decorations">
+      /* Subtle geometric grid background */
+      .bg-grid-pattern {
+        background-image: radial-gradient(rgba(126, 164, 29, 0.08) 1px, transparent 1px);
+        background-size: 32px 32px;
+      }
+
+      /* Monogram outline style in background */
+      .monogram-bg {
+        user-select: none;
+        pointer-events: none;
+        opacity: 0.05;
+        stroke-width: 1.5;
+      }
+
+      /* Smooth card hover lift */
+      .project-card {
+        transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+      }
+
+      .project-card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(158, 200, 40, 0.45);
+        box-shadow: 0 16px 36px -12px rgba(0, 0, 0, 0.7);
+      }
+    </style>
+  </head>
+  <body class="bg-brand-black text-gray-200 font-sans antialiased relative selection:bg-brand-limeLight selection:text-black">
+    <!-- BEGIN: MainHeader -->
+    <!-- Sticky / Floating Navigation Bar -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-[#090a07]/85 backdrop-blur-md border-b border-brand-border/60">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+        <!-- Brand Logo -->
+        <a class="flex items-center gap-3 group" href="#hero">
+          <div class="w-9 h-9 rounded-full bg-brand-lime/20 border border-brand-lime flex items-center justify-center text-brand-limeLight font-heavy text-base group-hover:scale-105 transition-transform"> K </div>
+          <span class="font-heavy text-xl tracking-wider text-white group-hover:text-brand-limeLight transition-colors">KRIS</span>
+        </a>
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-gray-300">
+          <a class="hover:text-brand-limeLight transition-colors" href="#hero">Home</a>
+          <a class="hover:text-brand-limeLight transition-colors" href="#projects">My Projects</a>
+          <a class="hover:text-brand-limeLight transition-colors" href="#tools">Tools</a>
+          <a class="hover:text-brand-limeLight transition-colors" href="#contact">Contacts</a>
+        </nav>
+        <!-- Action Button / Mobile Indicator -->
+        <div class="flex items-center gap-4">
+          <a class="hidden sm:inline-flex items-center justify-center px-4 py-2 text-xs font-semibold uppercase tracking-wider text-black bg-brand-lime hover:bg-brand-limeLight rounded-md transition-all shadow-[0_0_15px_rgba(126,164,29,0.3)]" href="./John Kristianne Tabile_UIUX_Resume_2026.pdf" target="_blank"> Hire Me </a>
+        </div>
+      </div>
+    </header>
+    <!-- END: MainHeader -->
+    <!-- BEGIN: HeroSection -->
+    <section class="relative pt-36 pb-24 md:pt-48 md:pb-32 px-4 sm:px-6 lg:px-8 overflow-hidden bg-grid-pattern flex flex-col items-center justify-center text-center" id="hero">
+      <!-- Giant Monogram Background Graphic -->
+      <div class="absolute inset-0 flex items-center justify-center pointer-events-none -z-10 select-none overflow-hidden">
+        <svg class="w-[720px] h-[720px] stroke-brand-limeLight monogram-bg" fill="none" viewbox="0 0 100 100">
+          <path d="M 25,10 L 25,90 M 25,50 L 75,10 M 45,35 L 80,90" stroke="currentColor" stroke-width="1.5"></path>
+        </svg>
+      </div>
+      <div class="max-w-4xl mx-auto flex flex-col items-center">
+        <!-- Eyebrow Subheader -->
+        <p class="text-xs sm:text-sm tracking-[0.25em] uppercase text-gray-400 font-semibold mb-5"> WELCOME TO MY UI/UX PORTFOLIO </p>
+        <!-- Main Headline -->
+        <h1 class="font-heavy text-3xl sm:text-5xl lg:text-6xl text-white tracking-tight leading-[1.1] mb-6 uppercase text-glow max-w-3xl"> UI/UX DESIGNER &amp; FRONT-END <span class="text-brand-limeLight">DEVELOPER</span>
+        </h1>
+        <!-- Personal Salutation -->
+        <h2 class="text-lg sm:text-xl font-semibold text-gray-100 mb-4"> Hello! I'm Kris, a UI/UX Designer based in the Philippines. </h2>
+        <!-- Bio / Summary -->
+        <p class="text-sm sm:text-base text-gray-400 max-w-2xl leading-relaxed mb-8"> UI/UX Designer with 2+ years of experience crafting intuitive, responsive web and mobile interfaces. Skilled in Figma, HTML5, CSS3, Bootstrap, and JavaScript, I bridge design and front-end development to turn user needs into clean, functional digital products. </p>
+        <!-- Primary Call to Action Button -->
+        <a class="inline-flex items-center justify-center px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide text-black bg-brand-lime hover:bg-brand-limeLight transition-all transform hover:scale-[1.02] shadow-[0_0_25px_rgba(126,164,29,0.35)] mb-14" href="#projects"> Explore Featured Projects </a>
+        <!-- Specialized Stack & Core Technologies Badges -->
+        <div class="w-full pt-6 border-t border-brand-border/40">
+          <p class="text-[11px] sm:text-xs tracking-[0.2em] uppercase text-gray-500 font-medium mb-4"> SPECIALIZED STACK | CORE TECHNOLOGIES </p>
+          <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
+            <span class="px-4 py-1.5 rounded-full text-xs font-medium bg-[#141710] border border-brand-border text-gray-300">Figma</span>
+            <span class="px-4 py-1.5 rounded-full text-xs font-medium bg-[#141710] border border-brand-border text-gray-300">HTML</span>
+            <span class="px-4 py-1.5 rounded-full text-xs font-medium bg-[#141710] border border-brand-border text-gray-300">CSS</span>
+            <span class="px-4 py-1.5 rounded-full text-xs font-medium bg-[#141710] border border-brand-border text-gray-300">Bootstrap</span>
+            <span class="px-4 py-1.5 rounded-full text-xs font-medium bg-[#141710] border border-brand-border text-gray-300">JavaScript</span>
+            <span class="px-4 py-1.5 rounded-full text-xs font-medium bg-[#141710] border border-brand-border text-gray-300">Git</span>
+            <span class="px-4 py-1.5 rounded-full text-xs font-medium bg-[#141710] border border-brand-border text-gray-300">GitHub</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END: HeroSection -->
+    <!-- BEGIN: AccentDivider -->
+    <!-- Horizontal thin green tracker bar with "PORTFOLIO 2026" -->
+    <div class="w-full border-t border-brand-limeLight/40 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-end">
+        <div class="bg-brand-black px-4 -translate-y-1/2 flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-brand-limeLight animate-pulse"></span>
+          <span class="font-heavy text-xs uppercase tracking-widest text-white">PORTFOLIO 2026</span>
+        </div>
+      </div>
+    </div>
+    <!-- END: AccentDivider -->
+    <!-- BEGIN: ToolsSection -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center" id="tools">
+      <h2 class="font-heavy text-3xl sm:text-4xl text-white tracking-wider uppercase mb-12"> TOOLS </h2>
+      <!-- Tools Icon Cards Grid -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-4 max-w-5xl mx-auto">
+        <!-- HTML5 -->
+        <div class="group flex flex-col items-center justify-center p-4 h-28 rounded-xl bg-[#11140e] border border-brand-border/80 hover:border-orange-500/50 hover:bg-[#161a12] transition-all">
+          <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-orange-500/10 text-orange-500 font-heavy text-2xl font-bold mb-1"> 5 </div>
+          <span class="text-[11px] font-medium text-gray-400 group-hover:text-gray-200">HTML5</span>
+        </div>
+        <!-- CSS3 -->
+        <div class="group flex flex-col items-center justify-center p-4 h-28 rounded-xl bg-[#11140e] border border-brand-border/80 hover:border-blue-500/50 hover:bg-[#161a12] transition-all">
+          <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-blue-500/10 text-blue-400 font-heavy text-2xl font-bold mb-1"> 3 </div>
+          <span class="text-[11px] font-medium text-gray-400 group-hover:text-gray-200">CSS3</span>
+        </div>
+        <!-- Bootstrap -->
+        <div class="group flex flex-col items-center justify-center p-4 h-28 rounded-xl bg-[#11140e] border border-brand-border/80 hover:border-purple-500/50 hover:bg-[#161a12] transition-all">
+          <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-purple-500/10 text-purple-400 font-heavy text-2xl font-bold mb-1"> B </div>
+          <span class="text-[11px] font-medium text-gray-400 group-hover:text-gray-200">Bootstrap</span>
+        </div>
+        <!-- JavaScript -->
+        <div class="group flex flex-col items-center justify-center p-4 h-28 rounded-xl bg-[#11140e] border border-brand-border/80 hover:border-yellow-400/50 hover:bg-[#161a12] transition-all">
+          <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-yellow-400/10 text-yellow-400 font-heavy text-2xl font-bold mb-1"> JS </div>
+          <span class="text-[11px] font-medium text-gray-400 group-hover:text-gray-200">JavaScript</span>
+        </div>
+        <!-- MongoDB -->
+        <div class="group flex flex-col items-center justify-center p-4 h-28 rounded-xl bg-[#11140e] border border-brand-border/80 hover:border-emerald-500/50 hover:bg-[#161a12] transition-all">
+          <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-emerald-500/10 text-emerald-400 mb-1">
+            <svg class="w-7 h-7" fill="currentColor" viewbox="0 0 24 24">
+              <path d="M12 2C12 2 7 7.5 7 13.5C7 17.09 9.91 20 13.5 20C17.09 20 20 17.09 20 13.5C20 7.5 12 2 12 2ZM12.7 18.2V14.1H11.3V18.2C9.5 17.7 8.3 16.1 8.3 14.2C8.3 10.7 11.2 6.5 12 5.5C12.8 6.5 15.7 10.7 15.7 14.2C15.7 16.1 14.5 17.7 12.7 18.2Z"></path>
+            </svg>
+          </div>
+          <span class="text-[11px] font-medium text-gray-400 group-hover:text-gray-200">MongoDB</span>
+        </div>
+        <!-- Express -->
+        <div class="group flex flex-col items-center justify-center p-4 h-28 rounded-xl bg-[#11140e] border border-brand-border/80 hover:border-gray-300/50 hover:bg-[#161a12] transition-all">
+          <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-white/10 text-white font-heavy text-xl font-bold mb-1"> ex </div>
+          <span class="text-[11px] font-medium text-gray-400 group-hover:text-gray-200">Express</span>
+        </div>
+        <!-- React -->
+        <div class="group flex flex-col items-center justify-center p-4 h-28 rounded-xl bg-[#11140e] border border-brand-border/80 hover:border-cyan-400/50 hover:bg-[#161a12] transition-all">
+          <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-cyan-400/10 text-cyan-400 mb-1">
+            <svg class="w-7 h-7 animate-[spin_10s_linear_infinite]" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24">
+              <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(0 12 12)"></ellipse>
+              <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"></ellipse>
+              <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"></ellipse>
+              <circle cx="12" cy="12" fill="currentColor" r="1.5"></circle>
+            </svg>
+          </div>
+          <span class="text-[11px] font-medium text-gray-400 group-hover:text-gray-200">React</span>
+        </div>
+        <!-- Node.js -->
+        <div class="group flex flex-col items-center justify-center p-4 h-28 rounded-xl bg-[#11140e] border border-brand-border/80 hover:border-green-500/50 hover:bg-[#161a12] transition-all">
+          <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-green-500/10 text-green-500 mb-1">
+            <svg class="w-7 h-7" fill="currentColor" viewbox="0 0 24 24">
+              <path d="M12 2L3 7.2V16.8L12 22L21 16.8V7.2L12 2ZM12 4.1L18.8 8L12 12L5.2 8L12 4.1ZM4.8 9.5L11.1 13.2V20.2L4.8 16.5V9.5ZM12.9 20.2V13.2L19.2 9.5V16.5L12.9 20.2Z"></path>
+            </svg>
+          </div>
+          <span class="text-[11px] font-medium text-gray-400 group-hover:text-gray-200">Node.js</span>
+        </div>
+      </div>
+    </section>
+    <!-- END: ToolsSection -->
+    <!-- BEGIN: ProjectsSection -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto" id="projects">
+      <div class="text-center mb-16">
+        <h2 class="font-heavy text-3xl sm:text-5xl text-white tracking-wider uppercase"> MY PROJECTS </h2>
+      </div>
+      <!-- 6 Projects Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+        <!-- Project 1: E-commerce API Documentation -->
+        <article class="project-card flex flex-col justify-between bg-[#11140e] border border-brand-border/90 rounded-2xl p-6 relative overflow-hidden group">
+          <div>
+            <!-- Header Meta -->
+            <div class="flex items-center justify-between text-[11px] font-bold tracking-widest uppercase mb-6 text-gray-400">
+              <span class="px-2.5 py-1 rounded bg-[#1a2014] text-brand-limeLight border border-brand-border">BACKEND API</span>
+              <span class="text-gray-500">2026</span>
+            </div>
+            <!-- Project Thumbnail Graphic -->
+            <div class="w-full aspect-video rounded-xl bg-gradient-to-b from-[#182110] to-[#0c0f08] border border-brand-border/60 flex items-center justify-center mb-6 overflow-hidden relative">
+              <div class="w-24 h-24 rounded-full bg-blue-600 flex items-center justify-center shadow-lg relative overflow-hidden">
+                <!-- Mountain & Sun placeholder artwork matching reference snapshot -->
+                <svg class="w-14 h-14 text-white" fill="currentColor" viewbox="0 0 24 24">
+                  <path d="M19.5 21a3 3 0 0 0 3-3v-4.5a3 3 0 0 0-3-3h-1.5a3 3 0 0 0-3 3V18a3 3 0 0 0 3 3h1.5z" opacity="0"></path>
+                  <path d="M14 6l-3.75 5h3.25L9 18h11l-6-12z" fill="#ffffff"></path>
+                  <path d="M5 18l3.5-4.5L11 17H5z" fill="#dbeafe"></path>
+                  <circle cx="6" cy="8" fill="#ffffff" r="2.5"></circle>
+                </svg>
+              </div>
+            </div>
+            <!-- Title & Description -->
+            <h3 class="font-heavy text-lg uppercase text-white tracking-wide mb-3 group-hover:text-brand-limeLight transition-colors"> E-COMMERCE API DOCUMENTATION </h3>
+            <p class="text-xs text-gray-400 leading-relaxed mb-6"> Dynamic E-Commerce Workflow Management. The system features dynamic routes for order processing, real-time inventory updates, and secure user authentication. It also supports seamless automated order reporting and comprehensive product management. Documented Backend API published publicly using Postman. </p>
+          </div>
+          <!-- Footer Meta & Arrow Link -->
+          <div class="pt-4 border-t border-brand-border/60 flex items-center justify-between text-xs text-gray-400">
+            <span>Node.js • Express • Postman</span>
+            <a aria-label="View project details" class="w-8 h-8 rounded-full border border-brand-border/90 flex items-center justify-center text-gray-300 hover:text-white hover:bg-brand-lime hover:border-brand-lime transition-all" href="#contact">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+                <path d="M7 17L17 7M17 7H7M17 7V17"></path>
+              </svg>
+            </a>
+          </div>
+        </article>
+        <!-- Project 2: Course Booking API Documentation -->
+        <article class="project-card flex flex-col justify-between bg-[#11140e] border border-brand-border/90 rounded-2xl p-6 relative overflow-hidden group">
+          <div>
+            <!-- Header Meta -->
+            <div class="flex items-center justify-between text-[11px] font-bold tracking-widest uppercase mb-6 text-gray-400">
+              <span class="px-2.5 py-1 rounded bg-[#1a2014] text-brand-limeLight border border-brand-border">REST API</span>
+              <span class="text-gray-500">2026</span>
+            </div>
+            <!-- Project Thumbnail Graphic -->
+            <div class="w-full aspect-video rounded-xl bg-gradient-to-b from-[#182110] to-[#0c0f08] border border-brand-border/60 flex items-center justify-center mb-6 overflow-hidden relative">
+              <div class="w-24 h-24 rounded-full bg-blue-600 flex items-center justify-center shadow-lg relative overflow-hidden">
+                <svg class="w-14 h-14 text-white" fill="currentColor" viewbox="0 0 24 24">
+                  <path d="M14 6l-3.75 5h3.25L9 18h11l-6-12z" fill="#ffffff"></path>
+                  <path d="M5 18l3.5-4.5L11 17H5z" fill="#dbeafe"></path>
+                  <circle cx="6" cy="8" fill="#ffffff" r="2.5"></circle>
+                </svg>
+              </div>
+            </div>
+            <!-- Title & Description -->
+            <h3 class="font-heavy text-lg uppercase text-white tracking-wide mb-3 group-hover:text-brand-limeLight transition-colors"> COURSE BOOKING API DOCUMENTATION </h3>
+            <p class="text-xs text-gray-400 leading-relaxed mb-6"> RESTful API for managing course enrollments, featuring user registration, authentication, and retrieval of user details. Supports course creation, updates, archiving, activation, and student enrollment. Publicly documented using Postman. </p>
+          </div>
+          <!-- Footer Meta & Arrow Link -->
+          <div class="pt-4 border-t border-brand-border/60 flex items-center justify-between text-xs text-gray-400">
+            <span>Node.js • Express • MongoDB</span>
+            <a aria-label="View project details" class="w-8 h-8 rounded-full border border-brand-border/90 flex items-center justify-center text-gray-300 hover:text-white hover:bg-brand-lime hover:border-brand-lime transition-all" href="#contact">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+                <path d="M7 17L17 7M17 7H7M17 7V17"></path>
+              </svg>
+            </a>
+          </div>
+        </article>
+        <!-- Project 3: Course Booking App -->
+        <article class="project-card flex flex-col justify-between bg-[#11140e] border border-brand-border/90 rounded-2xl p-6 relative overflow-hidden group">
+          <div>
+            <!-- Header Meta -->
+            <div class="flex items-center justify-between text-[11px] font-bold tracking-widest uppercase mb-6 text-gray-400">
+              <span class="px-2.5 py-1 rounded bg-[#1a2014] text-brand-limeLight border border-brand-border">MERN STACK</span>
+              <span class="text-gray-500">2026</span>
+            </div>
+            <!-- Project Thumbnail Graphic -->
+            <div class="w-full aspect-video rounded-xl bg-gradient-to-b from-[#182110] to-[#0c0f08] border border-brand-border/60 flex items-center justify-center mb-6 overflow-hidden relative">
+              <div class="w-24 h-24 rounded-full bg-blue-600 flex items-center justify-center shadow-lg relative overflow-hidden">
+                <svg class="w-14 h-14 text-white" fill="currentColor" viewbox="0 0 24 24">
+                  <path d="M14 6l-3.75 5h3.25L9 18h11l-6-12z" fill="#ffffff"></path>
+                  <path d="M5 18l3.5-4.5L11 17H5z" fill="#dbeafe"></path>
+                  <circle cx="6" cy="8" fill="#ffffff" r="2.5"></circle>
+                </svg>
+              </div>
+            </div>
+            <!-- Title & Description -->
+            <h3 class="font-heavy text-lg uppercase text-white tracking-wide mb-3 group-hover:text-brand-limeLight transition-colors"> COURSE BOOKING APP </h3>
+            <p class="text-xs text-gray-400 leading-relaxed mb-6"> A MERN-stack course enrollment system featuring user registration, authentication, and profile management. Authenticated users can create, update, archive, and activate courses. The platform also allows users to browse available courses and enroll seamlessly. </p>
+          </div>
+          <!-- Footer Meta & Arrow Link -->
+          <div class="pt-4 border-t border-brand-border/60 flex items-center justify-between text-xs text-gray-400">
+            <span>MongoDB • Express • React • Node</span>
+            <a aria-label="View project details" class="w-8 h-8 rounded-full border border-brand-border/90 flex items-center justify-center text-gray-300 hover:text-white hover:bg-brand-lime hover:border-brand-lime transition-all" href="#contact">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+                <path d="M7 17L17 7M17 7H7M17 7V17"></path>
+              </svg>
+            </a>
+          </div>
+        </article>
+        <!-- Project 4: E-commerce App -->
+        <article class="project-card flex flex-col justify-between bg-[#11140e] border border-brand-border/90 rounded-2xl p-6 relative overflow-hidden group">
+          <div>
+            <!-- Header Meta -->
+            <div class="flex items-center justify-between text-[11px] font-bold tracking-widest uppercase mb-6 text-gray-400">
+              <span class="px-2.5 py-1 rounded bg-[#1a2014] text-brand-limeLight border border-brand-border">FULL STACK</span>
+              <span class="text-gray-500">2026</span>
+            </div>
+            <!-- Project Thumbnail Graphic -->
+            <div class="w-full aspect-video rounded-xl bg-gradient-to-b from-[#182110] to-[#0c0f08] border border-brand-border/60 flex items-center justify-center mb-6 overflow-hidden relative">
+              <div class="w-24 h-24 rounded-full bg-blue-600 flex items-center justify-center shadow-lg relative overflow-hidden">
+                <svg class="w-14 h-14 text-white" fill="currentColor" viewbox="0 0 24 24">
+                  <path d="M14 6l-3.75 5h3.25L9 18h11l-6-12z" fill="#ffffff"></path>
+                  <path d="M5 18l3.5-4.5L11 17H5z" fill="#dbeafe"></path>
+                  <circle cx="6" cy="8" fill="#ffffff" r="2.5"></circle>
+                </svg>
+              </div>
+            </div>
+            <!-- Title & Description -->
+            <h3 class="font-heavy text-lg uppercase text-white tracking-wide mb-3 group-hover:text-brand-limeLight transition-colors"> E-COMMERCE APP </h3>
+            <p class="text-xs text-gray-400 leading-relaxed mb-6"> MERN E-Commerce Platform. The platform features dynamic product catalog with filtering and sorting, real-time search, seamless cart updates, secure checkout, and a comprehensive admin dashboard with real-time analytics and user management capabilities. </p>
+          </div>
+          <!-- Footer Meta & Arrow Link -->
+          <div class="pt-4 border-t border-brand-border/60 flex items-center justify-between text-xs text-gray-400">
+            <span>React • Node.js • MongoDB</span>
+            <a aria-label="View project details" class="w-8 h-8 rounded-full border border-brand-border/90 flex items-center justify-center text-gray-300 hover:text-white hover:bg-brand-lime hover:border-brand-lime transition-all" href="#contact">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+                <path d="M7 17L17 7M17 7H7M17 7V17"></path>
+              </svg>
+            </a>
+          </div>
+        </article>
+        <!-- Project 5: Airline Booking System Mockup -->
+        <article class="project-card flex flex-col justify-between bg-[#11140e] border border-brand-border/90 rounded-2xl p-6 relative overflow-hidden group">
+          <div>
+            <!-- Header Meta -->
+            <div class="flex items-center justify-between text-[11px] font-bold tracking-widest uppercase mb-6 text-gray-400">
+              <span class="px-2.5 py-1 rounded bg-[#1a2014] text-brand-limeLight border border-brand-border">UI/UX DESIGN</span>
+              <span class="text-gray-500">2026</span>
+            </div>
+            <!-- Project Thumbnail Graphic -->
+            <div class="w-full aspect-video rounded-xl bg-gradient-to-b from-[#182110] to-[#0c0f08] border border-brand-border/60 flex items-center justify-center mb-6 overflow-hidden relative">
+              <div class="w-24 h-24 rounded-full bg-blue-600 flex items-center justify-center shadow-lg relative overflow-hidden">
+                <svg class="w-14 h-14 text-white" fill="currentColor" viewbox="0 0 24 24">
+                  <path d="M14 6l-3.75 5h3.25L9 18h11l-6-12z" fill="#ffffff"></path>
+                  <path d="M5 18l3.5-4.5L11 17H5z" fill="#dbeafe"></path>
+                  <circle cx="6" cy="8" fill="#ffffff" r="2.5"></circle>
+                </svg>
+              </div>
+            </div>
+            <!-- Title & Description -->
+            <h3 class="font-heavy text-lg uppercase text-white tracking-wide mb-3 group-hover:text-brand-limeLight transition-colors"> AIRLINE BOOKING SYSTEM MOCKUP </h3>
+            <p class="text-xs text-gray-400 leading-relaxed mb-6"> Conceptual design showcasing an intuitive UI for flight search, seat selection, and booking confirmation, focusing on user experience and workflow efficiency. </p>
+          </div>
+          <!-- Footer Meta & Arrow Link -->
+          <div class="pt-4 border-t border-brand-border/60 flex items-center justify-between text-xs text-gray-400">
+            <span>Figma • UI Design • UX Flow</span>
+            <a aria-label="View project details" class="w-8 h-8 rounded-full border border-brand-border/90 flex items-center justify-center text-gray-300 hover:text-white hover:bg-brand-lime hover:border-brand-lime transition-all" href="#contact">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+                <path d="M7 17L17 7M17 7H7M17 7V17"></path>
+              </svg>
+            </a>
+          </div>
+        </article>
+        <!-- Project 6: Airline Booking System Prototype -->
+        <article class="project-card flex flex-col justify-between bg-[#11140e] border border-brand-border/90 rounded-2xl p-6 relative overflow-hidden group">
+          <div>
+            <!-- Header Meta -->
+            <div class="flex items-center justify-between text-[11px] font-bold tracking-widest uppercase mb-6 text-gray-400">
+              <span class="px-2.5 py-1 rounded bg-[#1a2014] text-brand-limeLight border border-brand-border">INTERACTIVE PROTOTYPE</span>
+              <span class="text-gray-500">2026</span>
+            </div>
+            <!-- Project Thumbnail Graphic -->
+            <div class="w-full aspect-video rounded-xl bg-gradient-to-b from-[#182110] to-[#0c0f08] border border-brand-border/60 flex items-center justify-center mb-6 overflow-hidden relative">
+              <div class="w-24 h-24 rounded-full bg-blue-600 flex items-center justify-center shadow-lg relative overflow-hidden">
+                <svg class="w-14 h-14 text-white" fill="currentColor" viewbox="0 0 24 24">
+                  <path d="M14 6l-3.75 5h3.25L9 18h11l-6-12z" fill="#ffffff"></path>
+                  <path d="M5 18l3.5-4.5L11 17H5z" fill="#dbeafe"></path>
+                  <circle cx="6" cy="8" fill="#ffffff" r="2.5"></circle>
+                </svg>
+              </div>
+            </div>
+            <!-- Title & Description -->
+            <h3 class="font-heavy text-lg uppercase text-white tracking-wide mb-3 group-hover:text-brand-limeLight transition-colors"> AIRLINE BOOKING SYSTEM PROTOTYPE </h3>
+            <p class="text-xs text-gray-400 leading-relaxed mb-6"> Interactive prototype simulating end-to-end airline booking functionalities, including flight search, reservation, payment processing, and real-time ticket management. </p>
+          </div>
+          <!-- Footer Meta & Arrow Link -->
+          <div class="pt-4 border-t border-brand-border/60 flex items-center justify-between text-xs text-gray-400">
+            <span>Figma • Prototyping • User Testing</span>
+            <a aria-label="View project details" class="w-8 h-8 rounded-full border border-brand-border/90 flex items-center justify-center text-gray-300 hover:text-white hover:bg-brand-lime hover:border-brand-lime transition-all" href="#contact">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+                <path d="M7 17L17 7M17 7H7M17 7V17"></path>
+              </svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <!-- END: ProjectsSection -->
+    <!-- BEGIN: ContactSection -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-brand-border/40" id="contact">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+        <!-- Left Column: Information & Profiles -->
+        <div class="lg:col-span-6 flex flex-col justify-between">
+          <div>
+            <!-- Eyebrow -->
+            <div class="flex items-center gap-2 text-xs font-semibold tracking-widest uppercase text-brand-limeLight mb-4">
+              <span class="w-2 h-2 rounded-full bg-brand-limeLight"></span> GET IN TOUCH / INQUIRIES
+            </div>
+            <!-- Headline -->
+            <h2 class="font-heavy text-3xl sm:text-5xl uppercase tracking-tight text-white leading-[1.1] mb-6"> LET'S BUILD SOMETHING ENDURING TOGETHER. </h2>
+            <!-- Descriptive Copy -->
+            <p class="text-sm sm:text-base text-gray-400 leading-relaxed mb-8 max-w-lg"> Available for select freelance engagements, design system architecture, and design engineering leadership. Let's discuss your timeline, challenges, and goals. </p>
+          </div>
+          <!-- Verified Profiles -->
+          <div class="mt-4">
+            <p class="text-xs uppercase tracking-widest font-semibold text-gray-400 mb-4"> VERIFIED PROFILES </p>
+            <div class="flex flex-wrap gap-2.5">
+              <a class="px-4 py-2 text-xs font-semibold rounded-md bg-brand-lime text-black hover:bg-brand-limeLight transition-colors" href="https://github.com/jkris92" rel="noopener noreferrer" target="_blank"> GitHub </a>
+              <a class="px-4 py-2 text-xs font-semibold rounded-md bg-brand-lime text-black hover:bg-brand-limeLight transition-colors" href="#"> Behance </a>
+              <a class="px-4 py-2 text-xs font-semibold rounded-md bg-brand-lime text-black hover:bg-brand-limeLight transition-colors" href="#"> LinkedIn </a>
+              <a class="px-4 py-2 text-xs font-semibold rounded-md bg-brand-lime text-black hover:bg-brand-limeLight transition-colors" href="#"> Facebook </a>
+            </div>
+          </div>
+        </div>
+        <!-- Right Column: Interactive Contact Form -->
+        <div class="lg:col-span-6">
+          <form class="bg-[#11140e] border border-brand-border/80 rounded-2xl p-6 sm:p-8 space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <!-- YOUR NAME -->
+              <div>
+                <label class="block text-xs uppercase font-bold tracking-wider text-gray-300 mb-2" for="contact-name"> YOUR NAME </label>
+                <input class="w-full bg-[#1b2016] border border-brand-border rounded-lg px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-brand-limeLight focus:border-brand-limeLight" id="contact-name" placeholder="Ex. John Doe" type="text" />
+              </div>
+              <!-- WORKING EMAIL -->
+              <div>
+                <label class="block text-xs uppercase font-bold tracking-wider text-gray-300 mb-2" for="contact-email"> WORKING EMAIL </label>
+                <input class="w-full bg-[#1b2016] border border-brand-border rounded-lg px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-brand-limeLight focus:border-brand-limeLight" id="contact-email" placeholder="Enter your email" type="email" />
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <!-- PROJECT TYPE -->
+              <div>
+                <label class="block text-xs uppercase font-bold tracking-wider text-gray-300 mb-2" for="contact-project-type"> PROJECT TYPE </label>
+                <input class="w-full bg-[#1b2016] border border-brand-border rounded-lg px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-brand-limeLight focus:border-brand-limeLight" id="contact-project-type" placeholder="Ex. Websites &amp; Landing Page" type="text" />
+              </div>
+              <!-- SCHEDULE MEETING -->
+              <div>
+                <label class="block text-xs uppercase font-bold tracking-wider text-gray-300 mb-2" for="contact-schedule"> SCHEDULE MEETING </label>
+                <input class="w-full bg-[#1b2016] border border-brand-border rounded-lg px-4 py-3 text-sm text-gray-300 placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-brand-limeLight focus:border-brand-limeLight" id="contact-schedule" type="date" />
+              </div>
+            </div>
+            <!-- TELL ME ABOUT YOUR PROJECT -->
+            <div>
+              <label class="block text-xs uppercase font-bold tracking-wider text-gray-300 mb-2" for="contact-message"> TELL ME ABOUT YOUR PROJECT </label>
+              <textarea class="w-full bg-[#1b2016] border border-brand-border rounded-lg px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-brand-limeLight focus:border-brand-limeLight resize-y" id="contact-message" placeholder="Enter your text here" rows="5"></textarea>
+            </div>
+            <!-- Submit Button -->
+            <button class="w-full py-3.5 rounded-lg text-sm font-bold uppercase tracking-wider text-black bg-brand-lime hover:bg-brand-limeLight transition-all shadow-[0_0_20px_rgba(126,164,29,0.3)]" type="submit"> Send Inquiry </button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <!-- END: ContactSection -->
+    <!-- BEGIN: BottomNewsletterCTA -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+      <div class="bg-[#11140e] border border-brand-border/90 rounded-2xl p-8 sm:p-12 relative overflow-hidden">
+        <!-- Newsletter Header -->
+        <div class="mb-8">
+          <h3 class="font-heavy text-2xl uppercase tracking-wider text-white mb-2"> KRIS </h3>
+          <p class="text-sm text-gray-400"> Stay updated on new case studies, projects, and dev builds. </p>
+        </div>
+        <!-- Newsletter Form -->
+        <form class="flex flex-col sm:flex-row gap-3 max-w-2xl mb-4" onsubmit="event.preventDefault();">
+          <input class="flex-1 bg-[#1a2016] border border-brand-border rounded-lg px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-brand-limeLight" placeholder="Enter your email" type="email" />
+          <button class="px-8 py-3 rounded-lg text-sm font-semibold tracking-wide text-black bg-brand-lime hover:bg-brand-limeLight transition-colors" type="submit"> Subscribe </button>
+        </form>
+        <!-- Disclaimer Note -->
+        <p class="text-[11px] text-gray-500 mb-12"> By subscribing you agree to with our Privacy Policy and provide consent to receive updates from our company. </p>
+        <!-- Footer Columns: Navigation, Connect, Follow Us -->
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-8 pt-8 border-t border-brand-border/60 text-xs text-gray-400">
+          <div>
+            <h4 class="font-bold text-gray-200 uppercase tracking-wider mb-3">Navigation</h4>
+            <ul class="space-y-2">
+              <li>
+                <a class="hover:text-brand-limeLight transition-colors" href="#projects">Work</a>
+              </li>
+              <li>
+                <a class="hover:text-brand-limeLight transition-colors" href="#hero">About</a>
+              </li>
+              <li>
+                <a class="hover:text-brand-limeLight transition-colors" href="#projects">Resume / CV</a>
+              </li>
+              <li>
+                <a class="hover:text-brand-limeLight transition-colors" href="#contact">Contacts</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold text-gray-200 uppercase tracking-wider mb-3">Connect</h4>
+            <ul class="space-y-2">
+              <li>
+                <a class="hover:text-brand-limeLight transition-colors" href="#">Behance</a>
+              </li>
+              <li>
+                <a class="hover:text-brand-limeLight transition-colors" href="https://github.com/jkris92" rel="noopener noreferrer" target="_blank">GitHub</a>
+              </li>
+              <li>
+                <a class="hover:text-brand-limeLight transition-colors" href="#">LinkedIn</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold text-gray-200 uppercase tracking-wider mb-3">Follow Us</h4>
+            <ul class="space-y-2">
+              <li>
+                <a class="hover:text-brand-limeLight transition-colors" href="#">Facebook</a>
+              </li>
+              <li>
+                <a class="hover:text-brand-limeLight transition-colors" href="#">Instagram</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END: BottomNewsletterCTA -->
+    <!-- BEGIN: MainFooter -->
+    <footer class="border-t border-brand-border/40 py-8 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
+      <div> © 2026. All rights reserved </div>
+      <div class="flex items-center space-x-6">
+        <a class="hover:text-gray-300 transition-colors" href="#">Privacy Policy</a>
+        <a class="hover:text-gray-300 transition-colors" href="#">Terms of Service</a>
+        <a class="hover:text-gray-300 transition-colors" href="#">Cookies Settings</a>
+      </div>
+    </footer>
+    <!-- END: MainFooter -->
+    <!-- BEGIN: BackToTop -->
+    <!-- Floating Back to Top Button on bottom right -->
+    <a aria-label="Back to top" class="fixed bottom-6 right-6 w-11 h-11 rounded-full bg-brand-lime hover:bg-brand-limeLight text-black flex items-center justify-center shadow-lg transition-transform hover:scale-110 z-40" href="#hero">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24">
+        <path d="M12 19V5M5 12l7-7 7 7"></path>
+      </svg>
+    </a>
+    <!-- END: BackToTop -->
+  </body>
+</html>
